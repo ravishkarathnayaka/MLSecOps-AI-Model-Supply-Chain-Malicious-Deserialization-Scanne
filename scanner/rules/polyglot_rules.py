@@ -31,7 +31,7 @@ ARCHIVE_MODEL_HEADERS: List[Tuple[bytes, str]] = [
 def detect_polyglot_payload(data: bytes, source_name: str = "model.bin") -> List[Finding]:
     """Inspects raw byte buffer for conflicting format signatures indicating polyglot smuggling."""
     findings: List[Finding] = []
-    if len(data) < 32:
+    if len(data) < 16:
         return findings
 
     # Check if file starts with image/document header
