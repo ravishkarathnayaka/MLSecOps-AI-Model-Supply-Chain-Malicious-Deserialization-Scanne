@@ -505,6 +505,9 @@ Install production admission controls via Helm or native Kubernetes policies:
 - **Envoy ext_authz:** Zero-trust service mesh sidecar filter for Istio/Envoy inference clusters.
 
 ### Extended Documentation
+- [PEFT & LoRA Adapter Security Hardening Guide](docs/lora_adapter_security_guide.md)
+- [Enterprise CycloneDX 1.6 ML-BOM & CSAF 2.0 Integration Guide](docs/cyclonedx_mlbom_integration_guide.md)
+- [Zero-Trust Kubernetes AI Defense Architecture Guide (Kyverno & Istio)](docs/kubernetes_kyverno_istio_ai_defense_guide.md)
 - [Quantization Security Guide (AWQ, GPTQ, bitsandbytes, EXL2, HQQ)](docs/quantization_security_guide.md)
 - [AI Regulatory Compliance & Governance Guide (NIST AI RMF, EU AI Act, ISO 42001, CISA)](docs/ai_compliance_governance_guide.md)
 - [Zero-Trust Kubernetes Network Policy & Pod Isolation Guide (Cilium, Calico, OPA Rego)](docs/zero_trust_network_policy_guide.md)
